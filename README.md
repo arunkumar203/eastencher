@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Customer Registration App
+
+A configurable customer registration system built with Next.js and MongoDB.
+
+## Features
+
+- **Dynamic Form**: The registration form is driven by a configuration stored in the database.
+- **Admin Interface**: Edit the form structure, fields, validation, and labels via the Admin UI.
+- **Data Persistence**: Customer data is saved to MongoDB.
+- **Configurable Validation**: Support for required fields, regex patterns, and length constraints.
+- **Premium Design**: Modern, responsive UI with vanilla CSS.
 
 ## Getting Started
 
-First, run the development server:
+1.  **Prerequisites**: Ensure you have Node.js installed and a MongoDB instance running (locally or cloud).
+2.  **Environment Setup**:
+    Create a `.env.local` file in the root directory if you need to override the default DB URI:
+    ```
+    MONGODB_URI=mongodb://localhost:27017/customer-app
+    ```
+3.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
+4.  **Run Locally**:
+    ```bash
+    npm run dev
+    ```
+5.  **Access the App**:
+    - **Registration Form**: [http://localhost:3000](http://localhost:3000)
+    - **Admin Configuration**: [http://localhost:3000/admin](http://localhost:3000/admin)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Usage
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  Open the Admin page (`/admin`) to configure the form fields.
+2.  Add fields like Text, Email, Date, Select, Checkbox.
+3.  Set labels, placeholders, and validation rules.
+4.  Save the configuration.
+5.  Go to the main page (`/`) to see the generated form.
+6.  Fill out the form and click "Save" to register a customer.
+7.  Click "Cancel" to reset the form.
